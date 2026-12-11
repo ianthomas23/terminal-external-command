@@ -3,6 +3,7 @@ channels:
   - conda-forge
 dependencies:
   - nodejs=24
+  - pip
   - jupyter_server
   - jupyterlab
   - jupyterlite-terminal
